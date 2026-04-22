@@ -76,7 +76,7 @@ public class NotificationHelper {
     // ── Show the notification (called from BroadcastReceiver) ─────────────────
 
     public static void showNotification(Context context, int taskId,
-                                        String title, String description) {
+                                         String title, String description) {
         Intent mainIntent = context.getPackageManager()
                 .getLaunchIntentForPackage(context.getPackageName());
         PendingIntent contentIntent = PendingIntent.getActivity(
