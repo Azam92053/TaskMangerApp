@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-debug-39:\\layout_item_task.xml.flat",
+        "source": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-main-41:\\layout\\item_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-debug-39:\\layout_activity_add_edit_task.xml.flat",
+        "source": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-main-41:\\layout\\activity_add_edit_task.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-debug-39:\\drawable_bg_search.xml.flat",
+        "source": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-main-41:\\drawable\\bg_search.xml"
+    },
+    {
+        "merged": "com.taskmanager.app-debug-39:/layout_activity_main.xml.flat",
+        "source": "com.taskmanager.app-main-41:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-debug-39:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-main-41:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-debug-39:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-main-41:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-debug-39:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-main-41:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-debug-39:\\drawable_bg_chip_category.xml.flat",
+        "source": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-main-41:\\drawable\\bg_chip_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-debug-39:\\drawable_bg_spinner.xml.flat",
+        "source": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-main-41:\\drawable\\bg_spinner.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-debug-39:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-main-41:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-debug-39:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-main-41:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-debug-39:\\drawable_ic_notification.xml.flat",
+        "source": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-main-41:\\drawable\\ic_notification.xml"
+    },
+    {
+        "merged": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-debug-39:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Azam\\.gradle\\daemon\\8.13\\com.taskmanager.app-main-41:\\drawable\\ic_launcher_foreground.xml"
+    }
+]

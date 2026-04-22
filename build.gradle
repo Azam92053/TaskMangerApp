@@ -1,0 +1,8 @@
+// Top-level build file — configuration options common to all sub-projects/modules.
+plugins {
+    id 'com.android.application' version '8.11.2' apply false  // ✅ Updated AGP
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}

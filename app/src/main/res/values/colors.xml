@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary -->
+    <color name="colorPrimary">#5C6BC0</color>
+    <color name="colorPrimaryVariant">#3949AB</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#7C4DFF</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+
+    <!-- Surface -->
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#1C1B1F</color>
+    <color name="colorSurfaceVariant">#F3EFF4</color>
+    <color name="colorOnSurfaceVariant">#49454E</color>
+    <color name="colorBackground">#F8F8FF</color>
+
+    <!-- Priority -->
+    <color name="priority_high">#E53935</color>
+    <color name="priority_medium">#FFB300</color>
+    <color name="priority_low">#43A047</color>
+
+    <!-- Misc -->
+    <color name="overdue_red">#D32F2F</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#E0E0E0</color>
+</resources>

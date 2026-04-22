@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TaskManager" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#7986CB</item>
+        <item name="colorPrimaryVariant">#5C6BC0</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSecondary">#B39DDB</item>
+        <item name="colorOnSecondary">#1C1B1F</item>
+
+        <item name="colorSurface">#1C1B1F</item>
+        <item name="colorOnSurface">#E6E1E5</item>
+        <item name="colorSurfaceVariant">#49454F</item>
+        <item name="colorOnSurfaceVariant">#CAC4D0</item>
+        <item name="android:colorBackground">#111014</item>
+
+        <item name="android:statusBarColor">#1C1B1F</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
